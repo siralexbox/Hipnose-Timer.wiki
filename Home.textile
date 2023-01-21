@@ -9,7 +9,7 @@ Color of the output can be customized.
 
 Future releases will include TCP control and a built-in webserver so that the timer output can be accessed from any browser on the network.
 
-![Example](https://github.com/siralexbox/Hipnose-Timer/blob/master/Hipnose_Timer.PNG)
+!https://github.com/siralexbox/Hipnose-Timer/blob/master/Hipnose_Timer.PNG(Example)!
 
 Output example
 !https://github.com/siralexbox/Hipnose-Timer/blob/master/Timer_output.PNG(Example)!
