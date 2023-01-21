@@ -12,4 +12,4 @@ Future releases will include TCP control and a built-in webserver so that the ti
 ![Example](https://github.com/siralexbox/Hipnose-Timer/blob/master/Hipnose_Timer.PNG)
 
 Output example
-!https://github.com/siralexbox/Hipnose-Timer/blob/master/Timer_output.PNG(Example)!
+![Example](https://github.com/siralexbox/Hipnose-Timer/blob/master/Timer_output.PNG)
