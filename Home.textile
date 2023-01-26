@@ -9,6 +9,13 @@ Color of the output can be customized.
 
 Future releases will include TCP control and a built-in webserver so that the timer output can be accessed from any browser on the network.
 
+v1.2
+Now with negative cont.
+Orange color on minute 3 and red on 1. This is selectible on settings.
+Add 1 second Jog control.
+End of show display.
+!https://github.com/siralexbox/Hipnose-Timer/blob/v1.2/Hipnose_Timer_1.2.PNG(image)!
+
 Constelation version
 !https://github.com/siralexbox/Hipnose-Timer/blob/master/Hipnose_Timer_Constelation.PNG(Example)!
 
